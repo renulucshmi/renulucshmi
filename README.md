@@ -1,74 +1,78 @@
-# Hi there! 👋 I'm Renulucshmi  
+<div align="center">
 
-**Full Stack Developer | Tech Enthusiast | Community Builder | Undergraduate 🚀**  
+![Renulucshmi Prakasan](https://capsule-render.vercel.app/api?type=waving&color=0:1f883d,100:0969da&height=220&section=header&text=Renulucshmi%20Prakasan&fontSize=52&fontColor=ffffff&animation=fadeIn)
 
-Welcome to my GitHub!  
-I'm passionate about crafting **scalable web applications**, exploring **IoT innovations**, and building **user-centric solutions**.  
-I love combining technology, design, and collaboration to make an impact. 🌟  
+![Software developer, open to software engineering roles](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1200&color=1F883D&center=true&vCenter=true&width=700&height=40&lines=Software+developer;Final-year+IT+undergraduate;Former+trainee+software+engineer+at+99x;Open+to+software+engineering+roles)
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f883d?style=for-the-badge)](https://renulucshmi.github.io/portfolio-handwritten/)
+[![My CV](https://img.shields.io/badge/My%20CV-24292f?style=for-the-badge)](https://github.com/renulucshmi/portfolio-handwritten/blob/main/cv.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/renulucshmi/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=fff)](mailto:renulucshmip@gmail.com)
 
-## ⚡ Technologies & Tools  
+</div>
 
-**Frontend**  
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=000&style=for-the-badge)  
-![Next.js](https://img.shields.io/badge/-Next.js-000?logo=next.js&logoColor=fff&style=for-the-badge)  
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=fff&style=for-the-badge)  
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=000&style=for-the-badge)  
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?logo=tailwindcss&logoColor=fff&style=for-the-badge)  
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=fff&style=for-the-badge)  
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=fff&style=for-the-badge)  
+## About me
 
-**Backend**  
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=fff&style=for-the-badge)  
-![Express.js](https://img.shields.io/badge/-Express.js-000000?logo=express&logoColor=fff&style=for-the-badge)  
-![Next.js API](https://img.shields.io/badge/-Next.js%20API-000?logo=next.js&logoColor=fff&style=for-the-badge)  
+I am a final-year IT undergraduate at the University of Moratuwa. I build full-stack web apps, and sometimes hardware that talks to them.
 
-**Databases**  
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=fff&style=for-the-badge)  
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=fff&style=for-the-badge)  
-![MSSQL](https://img.shields.io/badge/-SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=fff&style=for-the-badge)  
+- 💼 Six months at **99x** as a trainee software engineer
+- 🏆 **Second runners-up** at Tech-Triathlon 2026 and SpiritX 2025
+- 🤝 **Secretary** of our IEEE Industry Applications Society chapter, and active in the Gavel Club
+- 📬 **Open to software engineering roles.** [Send me an email](mailto:renulucshmip@gmail.com)
+- 🐶 Dog lover. Brownie says hello
 
-**Tools & Others**  
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=fff&style=for-the-badge)  
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=fff&style=for-the-badge)  
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=fff&style=for-the-badge)  
+## Technologies
 
----
+**Frontend**<br>
+![React](https://img.shields.io/badge/React-eff2f5?style=for-the-badge&logo=react&logoColor=087ea4)
+![Next.js](https://img.shields.io/badge/Next.js-eff2f5?style=for-the-badge&logo=nextdotjs&logoColor=000)
+![Angular](https://img.shields.io/badge/Angular-eff2f5?style=for-the-badge&logo=angular&logoColor=dd0031)
+![TypeScript](https://img.shields.io/badge/TypeScript-eff2f5?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-eff2f5?style=for-the-badge&logo=javascript&logoColor=b59b00)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-eff2f5?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
 
-## 🌟 About Me  
+**Backend and cloud**<br>
+![Node.js](https://img.shields.io/badge/Node.js-eff2f5?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![NestJS](https://img.shields.io/badge/NestJS-eff2f5?style=for-the-badge&logo=nestjs&logoColor=E0234E)
+![Express](https://img.shields.io/badge/Express-eff2f5?style=for-the-badge&logo=express&logoColor=000)
+![AWS](https://img.shields.io/badge/AWS-eff2f5?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-eff2f5?style=for-the-badge&logo=docker&logoColor=2496ED)
 
-🎓 Third-year **IT Undergraduate** @ University of Moratuwa  
-🏆 Hackathon Finalist & SpiritX Runner-Up  
-👩‍💻 Passionate about **Next.js, MongoDB, IoT, and Full Stack Development**  
-📚 Always learning through **projects, volunteering, and leadership**  
-🤝 Active in **IEEE, Gavel, and student communities**  
-🐾 Dog lover (Brownie 🐶 ❤️)  
+**Databases**<br>
+![MongoDB](https://img.shields.io/badge/MongoDB-eff2f5?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-eff2f5?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-eff2f5?style=for-the-badge)
 
----
+**Languages, hardware and tools**<br>
+![Python](https://img.shields.io/badge/Python-eff2f5?style=for-the-badge&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-eff2f5?style=for-the-badge&logo=openjdk&logoColor=000)
+![ESP32](https://img.shields.io/badge/ESP32-eff2f5?style=for-the-badge&logo=espressif&logoColor=E7352C)
+![Git](https://img.shields.io/badge/Git-eff2f5?style=for-the-badge&logo=git&logoColor=F05032)
+![Postman](https://img.shields.io/badge/Postman-eff2f5?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![Figma](https://img.shields.io/badge/Figma-eff2f5?style=for-the-badge&logo=figma&logoColor=F24E1E)
 
-## 🚀 Projects  
+## A snake is eating my commits
 
-- **SkillSwap Hub** – A skill-exchange platform with role-based admin + automated badge system  
-- **GoalX** – SpiritX 2025 runner-up 🥈, sports equipment sharing for schools  
-- **QuickShift** – Gig platform for undergraduates & employers  
-- **Safe Carry Plus** – IoT-based smart luggage with fingerprint lock & GPS  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renulucshmi/renulucshmi/output/snake-dark.svg">
+  <img width="100%" alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/renulucshmi/renulucshmi/output/snake.svg">
+</picture>
 
-*(Check out more on my [Portfolio Website](https://www.renulucshmi.me) 🌐)*  
+## GitHub streak and rank
 
----
+<p align="center">
+  <img height="180" src="https://streak-stats.demolab.com/?user=renulucshmi&ring=1f883d&fire=1f883d&currStreakLabel=1f883d" alt="GitHub streak">
+</p>
 
-## 📊 GitHub Stats  
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=renulucshmi&show_icons=true&include_all_commits=true&hide=issues&custom_title=GitHub%20rank" alt="GitHub rank">
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=renulucshmi&layout=compact&hide=jupyter%20notebook" alt="Most used languages">
+</p>
 
+## My journey
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=renulucshmi&show_icons=true&theme=radical&cache_seconds=1800)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=renulucshmi&layout=compact&theme=radical&cache_seconds=1800)
----
-
-## 🌐 Connect with Me  
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?logo=linkedin&logoColor=fff&style=for-the-badge)](https://www.linkedin.com/in/renulucshmi/)  
-[![Portfolio](https://img.shields.io/badge/-Portfolio-0A192F?logo=vercel&logoColor=fff&style=for-the-badge)](https://www.renulucshmi.me)  
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=fff&style=for-the-badge)](https://github.com/renulucshmi)  
-[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=fff&style=for-the-badge)](mailto:renulucshmip@gmail.com)  
+| When | What |
+| --- | --- |
+| **2026** | Second runners-up at Tech-Triathlon, secretary of the IEEE IAS chapter, six months at 99x |
+| **2025** | Team lead of SkillSwap Hub, co-chair of OctWave 2.0, second runners-up at SpiritX |
+| **2023** | Started BSc Honours in IT at the University of Moratuwa |
